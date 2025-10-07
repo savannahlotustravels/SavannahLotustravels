@@ -31,26 +31,7 @@ const Footer = () => {
 
   return (
     <footer className="bg-luxury text-luxury-foreground">
-      {/* Newsletter Section */}
-      <div className="border-b border-luxury-foreground/20">
-        <div className="container mx-auto px-4 py-12">
-          <div className="max-w-2xl mx-auto text-center">
-            <h3 className="text-2xl font-bold mb-4">Stay Updated</h3>
-            <p className="text-luxury-foreground/80 mb-6">
-              Subscribe to our newsletter for the latest safari news, travel tips, and exclusive offers
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
-              <Input 
-                placeholder="Enter your email"
-                className="flex-1 bg-luxury-foreground/10 border-luxury-foreground/20 text-luxury-foreground placeholder:text-luxury-foreground/60"
-              />
-              <Button className="gradient-safari text-primary-foreground">
-                Subscribe
-              </Button>
-            </div>
-          </div>
-        </div>
-      </div>
+      
 
       {/* Main Footer Content */}
       <div className="container mx-auto px-4 py-16">
@@ -59,7 +40,7 @@ const Footer = () => {
           <div className="space-y-6">
             <div className="flex items-center space-x-3">
               <img 
-                src="/logo-savannah-lotus.jpeg" 
+                src="/Savannah Lotus.png" 
                 alt="Savannah Lotus" 
                 className="h-10 w-auto"
               />
@@ -72,11 +53,11 @@ const Footer = () => {
             <div className="space-y-2">
               <div className="flex items-center space-x-3 text-sm">
                 <Phone className="h-4 w-4" />
-                <span>+65 9123 4567</span>
+                <span>+60 11-6245 4385</span>
               </div>
               <div className="flex items-center space-x-3 text-sm">
                 <Mail className="h-4 w-4" />
-                <span>info@savannahlotus.com</span>
+                <span>savannahlotustravels@gmail.com</span>
               </div>
               <div className="flex items-center space-x-3 text-sm">
                 <MapPin className="h-4 w-4" />
@@ -137,7 +118,7 @@ const Footer = () => {
         <div className="container mx-auto px-4 py-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-sm text-luxury-foreground/60">
-              © 2024 Savannah Lotus. All rights reserved. | Privacy Policy | Terms of Service
+              © 2025 Savannah Lotus. All rights reserved. | Privacy Policy | Terms of Service
             </div>
             
             <div className="flex space-x-6">
